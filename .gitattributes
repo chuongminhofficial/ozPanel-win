@@ -6,3 +6,5 @@
 *.ico  binary
 *.cer  binary
 *.exe  binary
+
+*.exe    binary
