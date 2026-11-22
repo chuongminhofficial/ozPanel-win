@@ -1,0 +1,47 @@
+# Changelog — OZPanel Windows Edition
+
+All notable changes to OZPanel Windows Edition.
+Format: [Semantic Versioning](https://semver.org/)
+
+---
+
+## [9.1.2] — 2026-01-01
+
+### 🚀 Major: Cloudflare Tunnel (VPS & Home NAT/CGNAT → Public HTTPS)
+- **Tích hợp Cloudflare Tunnel** vào supervisor engine: vừa hỗ trợ **Quick TryCloudflare** (không tài khoản, nhận URL `*.trycloudflare.com` trong ~3 giây) vừa **Token Vĩnh viễn** (Zero Trust, chạy nền 24/7 tự khởi động lại)
+- **Nhận diện mạng VPS vs Máy tại nhà (NAT)** tự động: đọc IP LAN, kiểm tra IP Public, phân loại `HOME_NAT` / `VPS_PUBLIC` / `OFFLINE_LOCAL`, caching 60s
+- **Dọn rác hệ thống 1-Click** (`/api/system/cleanup`): xóa log > 5 MB, temp cũ, giải phóng GB đĩa
+- **Trợ lý AI DevOps** (`/api/ai/assist`): hiểu lệnh tự nhiên tiếng Việt — báo cáo hạ tầng, public cổng, cài cloudflared, kiểm tra mạng, vá WAF, dọn rác
+
+### 🏢 Tương thích Mở rộng (Windows Server 2012 → 2025)
+- `OzPanel.exe.manifest`: khai báo đầy đủ GUID tương thích Win 7 SP1 / 8 / 8.1 / 10 / 11 / Server 2008 R2 / 2012 / 2012 R2 / 2016 / 2019 / 2022 / 2025; giữ `asInvoker` đúng Store Policy 10.2
+- `oz_windows_vi.ps1`, `oz_installer.ps1`: hạ xuống `#requires -Version 4.0`; tự bật TLS 1.2 + TLS 1.3; fallback `netsh advfirewall` khi thiếu `New-NetFirewallRule`
+- Nhận diện chính xác phiên bản HĐH từ Registry: Windows 10/11, Server 2012/2012 R2/2016/2019/2022/2025
+
+### 🖥️ Desktop App C# — Native Windows
+- Đồng bộ `AssemblyVersion` / `FileVersion` → `9.1.2.0`
+- Thêm đèn trạng thái live **Cloudflare Tunnel** trên sidebar
+- Thêm thẻ nhanh **15. Cloudflare Tunnel** & **16. AI Assist & Cleanup**
+
+### 🌐 Web Dashboard UI
+- Trang **Cloudflare Tunnel** mới: banner mạng VPS/NAT 5 ô, Quick HTTPS form + 4 preset port, Token form, bảng quản lý tunnel (Start/Stop/Restart/Log/Delete/Copy URL), AI DevOps box, Cleanup button
+- KPI Trang chủ hiển thị số lượng Cloudflare Tunnel online
+- Phiên bản footer cập nhật v9.1.2-win · tương thích Windows 10/11 & Server 2012–2025 x64
+- Sửa lỗi khóa file log (`WinError 32`) khi tắt panel trên Windows — đóng toàn bộ `RotatingFileHandler` trong `Panel.close()`
+
+### 🔐 Build & Sign
+- **Chữ ký số Authenticode hợp lệ**: `CN=Chương Minh Studio, O=Chương Minh Studio, C=VN`
+- Payload SHA-256 được nhúng và xác thực tự động trong `oz_windows_vi.ps1`
+- PowerShell scripts (`oz_windows_vi.ps1`, `oz_installer.ps1`) được ký số Authenticode Valid
+
+---
+
+## [9.1.0] — 2025-12
+- Nâng cấp từ v9.0.8 → v9.1.0: đồng bộ với Linux OZPanel v9.1.2
+- Hỗ trợ MariaDB 11, PHP 8.3, Go 1.22, Node.js 20 LTS, Python 3.12
+- API server Python 830 endpoints, 118 resources
+- Tường lửa Windows Defender tích hợp (Windows Firewall rules)
+
+## [9.0.8] — 2025-10
+- Phiên bản phát hành đầu tiên OZPanel Windows Edition
+- Website, Reverse Proxy, Go/Node.js, MariaDB, Tường lửa, File Manager

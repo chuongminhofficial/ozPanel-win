@@ -1,0 +1,9 @@
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+*secret*
+*password*
+payload_clean.zip
+payload*.zip
