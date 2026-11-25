@@ -4,7 +4,8 @@
 
 | Version | Supported |
 |---------|-----------|
-| 9.1.2   | ✅ Active support |
+| 9.1.3   | ✅ Active support |
+| 9.1.2   | ✅ Security patches |
 | 9.0.x   | ⚠️ Security patches only |
 | < 9.0   | ❌ End of life |
 
@@ -12,7 +13,7 @@
 
 OZPanel Windows Edition được ký số bởi **Chương Minh Studio**:
 - **Subject**: `CN=Chương Minh Studio, O=Chương Minh Studio, C=VN`
-- **Thumbprint**: `A29BF24FE368BAF74A9B9B5199E0ACC32470041E`
+- **Thumbprint**: `CCB76F3DC00552B35C96938BA415BEE785B20ECD`
 - Chứng chỉ công khai: `ChuongMinhStudio-CodeSigning.cer` trong trang Release
 
 Để xác minh chữ ký trên Windows PowerShell:

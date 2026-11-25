@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/docs/assets/Logo-OZ.png" width="96" alt="OZPanel Logo"/>
 
-# OZPanel Windows Edition — Enterprise Control Panel v9.1.2
+# OZPanel Windows Edition — Enterprise Control Panel v9.1.3
 
 **Nền tảng Quản trị Máy chủ & Website toàn diện trên Windows 10/11 và Windows Server 2012–2025 x64**
 

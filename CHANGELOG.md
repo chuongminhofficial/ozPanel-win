@@ -5,6 +5,16 @@ Format: [Semantic Versioning](https://semver.org/)
 
 ---
 
+## [9.1.3] — 2026-11-25
+
+### 🏪 Microsoft Store Certification & Silent Installer Fix (Policy 10.2.9 / 10.3.4)
+- **Bộ cài đặt & gỡ cài đặt im lặng chuẩn Microsoft Store Win32**: hỗ trợ đầy đủ cờ `/silent`, `--silent`, `/S`, `/quiet`, `/verysilent` và `--uninstall-silent`, cài đặt 100% offline không phụ thuộc tải mạng trong bước cài từ Store
+- **Đăng ký Add/Remove Programs (ARP) & App Paths tự động**: ghi khóa `Software\Microsoft\Windows\CurrentVersion\Uninstall\ChuongMinhStudio.OzPanel` (hỗ trợ cả Machine-wide `Program Files` lẫn Per-User `%LocalAppData%\Programs\OzPanel`), tạo biểu tượng Start Menu `OZPanel.lnk`
+- **Tương thích Microsoft Surface Laptop (x64 & ARM64 Prism Emulation)**: gỡ bỏ chặn cứng `PROCESSOR_ARCHITECTURE` trên Windows 11 ARM64, cho phép khởi chạy mượt mà trên cả x64 và ARM64
+- **Sửa lỗi trích xuất script khi chạy quyền Standard User (`asInvoker`)**: tự động fallback sang `%LocalAppData%\OzPanel\oz.ps1` và nâng quyền UAC an toàn cho mọi tác vụ quản trị từ giao diện Desktop
+
+---
+
 ## [9.1.2] — 2026-01-01
 
 ### 🚀 Major: Cloudflare Tunnel (VPS & Home NAT/CGNAT → Public HTTPS)

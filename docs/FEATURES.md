@@ -1,4 +1,4 @@
-# Tính năng Chi tiết — OZPanel Windows Edition v9.1.2
+# Tính năng Chi tiết — OZPanel Windows Edition v9.1.3
 
 ## 1. Website & SSL (15 tính năng)
 1. **Danh sách Website** — Tìm kiếm, trạng thái, bật/tắt nhanh

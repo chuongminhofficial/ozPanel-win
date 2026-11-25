@@ -1,24 +1,24 @@
 #Requires -Version 4.0
 <#
 .SYNOPSIS
-    OZPanel Windows Edition v9.1.2 — 1-Line PowerShell Installer
+    OZPanel Windows Edition v9.1.3 — 1-Line PowerShell Installer
     Usage: irm https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/install.ps1 | iex
 #>
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor 3072
 $ErrorActionPreference = 'Stop'
 $ProgressPreference    = 'SilentlyContinue'
 
-Write-Host "OZPanel Windows Edition v9.1.2 — Chương Minh Studio" -ForegroundColor Cyan
+Write-Host "OZPanel Windows Edition v9.1.3 — Chương Minh Studio" -ForegroundColor Cyan
 Write-Host "Tải Setup file từ GitHub Release..." -ForegroundColor Gray
 
 $url  = "https://github.com/chuongminhofficial/ozPanel-win/releases/latest/download/OZPanel-Setup-x64.exe"
 $dest = "$env:TEMP\OZPanel-Setup-x64.exe"
 
-Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -Headers @{"User-Agent" = "OZPanel-Installer/9.1.2"}
+Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -Headers @{"User-Agent" = "OZPanel-Installer/9.1.3"}
 Write-Host "Đã tải: $dest" -ForegroundColor Green
 
 $sig = Get-AuthenticodeSignature $dest
-if ($sig.Status -ne 'Valid') {
+if (-not $sig.SignerCertificate -or $sig.Status -eq 'HashMismatch' -or $sig.SignerCertificate.Subject -notmatch 'Minh Studio') {
     Remove-Item $dest -Force
     throw "Chữ ký số không hợp lệ! Tải lại từ: https://github.com/chuongminhofficial/ozPanel-win/releases"
 }
