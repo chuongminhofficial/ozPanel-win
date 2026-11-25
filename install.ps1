@@ -9,9 +9,9 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference    = 'SilentlyContinue'
 
 Write-Host "OZPanel Windows Edition v9.1.3 — Chương Minh Studio" -ForegroundColor Cyan
-Write-Host "Tải Setup file từ GitHub Release..." -ForegroundColor Gray
+Write-Host "Tải Setup file v9.1.3 từ GitHub..." -ForegroundColor Gray
 
-$url  = "https://github.com/chuongminhofficial/ozPanel-win/releases/latest/download/OZPanel-Setup-x64.exe"
+$url  = "https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/releases/v9.1.3-win/OZPanel-Setup-x64.exe"
 $dest = "$env:TEMP\OZPanel-Setup-x64.exe"
 
 Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -Headers @{"User-Agent" = "OZPanel-Installer/9.1.3"}
