@@ -1,4 +1,4 @@
-# OZPanel Windows Installer — Silent Switches & Return Codes (v9.1.3+)
+# OZPanel Windows Installer — Silent Switches & Return Codes (v9.2.0+)
 
 Official documentation for **OZPanel Windows Edition (`OZPanel-Setup-x64.exe`)** command-line switches and EXE return codes used by **Microsoft Store**, **WinGet**, and enterprise deployment tools.
 
@@ -8,9 +8,9 @@ Official documentation for **OZPanel Windows Edition (`OZPanel-Setup-x64.exe`)**
 
 | Operation | Supported Switches | Behavior |
 |-----------|--------------------|----------|
-| **Silent Install** | `/silent` (recommended), `/s`, `/S`, `--silent`, `/quiet`, `--quiet`, `/verysilent` | Standalone, 100% offline installation with no UI. Installs to `C:\Program Files\OzPanel` (`HKLM`) when elevated, or `%LocalAppData%\Programs\OzPanel` (`HKCU`) when running in standard user scope. Registers Add/Remove Programs (`ChuongMinhStudio.OzPanel`), `App Paths\OzPanel.exe`, and Start Menu shortcut `OZPanel.lnk`. |
+| **Silent Install** | `/silent` (recommended), `/s`, `/S`, `--silent`, `/quiet`, `--quiet`, `/verysilent` | Standalone, 100% offline installation with no UI. Installs to `C:\Program Files\OzPanel` (`HKLM`) when elevated, or `%LocalAppData%\Programs\OzPanel` (`HKCU`) when running in standard user scope. Registers Add/Remove Programs (`ChuongMinhStudio.OzPanel`), `App Paths\OzPanel.exe`, and Start Menu shortcut `OZPanel.lnk`. Pass `--no-overwrite` to return `1638` if already installed. |
 | **Silent Uninstall** | `--uninstall-silent`, `/uninstall-silent`, `/uninstall` | Silently removes Start Menu shortcuts, Add/Remove Programs registry keys, scheduled supervisor task (if present), and application files. |
-| **Interactive GUI** | *(no arguments)* | Opens the native .NET Desktop Control Panel (`asInvoker`). |
+| **Interactive GUI** | *(no arguments)* | Opens the native .NET Desktop Control Panel (`asInvoker`). Optional `--lang en` or `--lang vi`. |
 
 ---
 

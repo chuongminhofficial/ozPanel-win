@@ -5,6 +5,20 @@ Format: [Semantic Versioning](https://semver.org/)
 
 ---
 
+## [9.2.0] — 2026-11-28
+
+### ⚡ Sửa triệt để lỗi treo tải & tối ưu đồng thời
+- **Sửa URL tải Python (404 → NuGet v3):** Chuyển từ NuGet v2 sang `api.nuget.org/v3-flatcontainer/python/3.12.10` + fallback `3.12.9` trong `dependencies.json`.
+- **Stream tải chống kẹt (`HttpClient`):** Thay `HttpWebRequest.BeginRead` bằng `HttpClient` streaming có timeout 30s/chunk, xuất log tiến trình `[PROGRESS] N%` qua UAC (`-ProgressLogFile`), sửa lỗi treo `Install-VC` và giữ nguyên TLS hệ thống.
+- **Mở khóa đồng thời Backend (`server.py`):** Loại bỏ khóa `LOCK` toàn cục khỏi `Handler.do_POST`, thêm hàng đợi tác vụ trực tiếp (`/api/jobs`, `/api/jobs/clear`) và tự động dọn thư mục runtime cài dở.
+
+### 🎨 Giao diện Apple Cupertino Pro & Tính năng mới
+- **Web Admin GUI & Landing Page mới (`/landing`):** Bố cục Apple Cupertino Sáng/Tối (`#F5F5F7` / `#000000`), nút tải EXE/PS1 trực tiếp, chuyển đổi ngôn ngữ `VI / EN`, Command Palette `Ctrl+K`.
+- **Chẩn đoán & Sức khỏe hệ thống:** Thêm **OZPanel System Doctor** (`/api/system/doctor`), kiểm tra HTTP & SSL từng Website (`/api/site/health`) và các mẫu dự án mới (`php-probe`, `apple-landing`, `wordpress-ready`, `laravel-ready`).
+- **Chuẩn Microsoft Store Win32 & Metadata:** Tích hợp đầy đủ trình cài/gỡ im lặng `/silent` / `--uninstall-silent` + mã lỗi chuẩn (`0`, `1223`, `1638`, `1618`, `112`, `3010`, `12029`, `1625`, `1603`) và bộ ảnh chụp Windows 11 thuần cho cả `en-US` & `vi-VN`.
+
+---
+
 ## [9.1.3] — 2026-11-25
 
 ### 🏪 Microsoft Store Certification & Silent Installer Fix (Policy 10.2.9 / 10.3.4)

@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/docs/assets/Logo-OZ.png" width="96" alt="OZPanel Logo"/>
 
-# OZPanel Windows Edition — Enterprise Control Panel v9.1.3
+# OZPanel Windows Edition — Enterprise Control Panel v9.2.0
 
 **Nền tảng Quản trị Máy chủ & Website toàn diện trên Windows 10/11 và Windows Server 2012–2025 x64**
 
@@ -39,10 +39,10 @@
 ## 📥 Cài đặt Nhanh (Quick Install)
 
 ### Cách 1: Setup File (Khuyên dùng)
-1. Tải [`OZPanel-Setup-x64.exe`](https://github.com/chuongminhofficial/ozPanel-win/releases/latest) từ trang Release
-2. Chạy EXE với quyền **Quản trị viên** (chuột phải → Run as administrator)
-3. Nhấn **[1] Cài đặt OZPanel** và chờ hoàn tất
-4. Nhấn **[4] Mở Panel** — trình duyệt tự mở `http://127.0.0.1:8888`
+1. Tải trực tiếp [`OZPanel-Setup-x64.exe` (v9.2.0-win Raw)](https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/releases/v9.2.0-win/OZPanel-Setup-x64.exe) hoặc từ [GitHub Releases](https://github.com/chuongminhofficial/ozPanel-win/releases/latest)
+2. Chạy EXE trực tiếp hoặc chạy im lặng bằng tham số `/silent` (`OZPanel-Setup-x64.exe /silent`)
+3. Nhấn **[1] Cài đặt OZPanel** và theo dõi thanh tiến trình trực tiếp
+4. Nhấn **[4] Mở Panel** — trình duyệt tự mở `http://127.0.0.1:8888` (hoặc `/landing`)
 
 ### Cách 2: PowerShell 1-Dòng
 ```powershell
