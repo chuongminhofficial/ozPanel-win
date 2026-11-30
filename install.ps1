@@ -1,20 +1,20 @@
-﻿#Requires -Version 4.0
+#Requires -Version 4.0
 <#
 .SYNOPSIS
-    OZPanel Windows Edition v9.2.0 — 1-Line PowerShell Installer
+    OZPanel Windows Edition v9.2.1 — 1-Line PowerShell Installer
     Usage: irm https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/install.ps1 | iex
 #>
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor 3072
 $ErrorActionPreference = 'Stop'
 $ProgressPreference    = 'SilentlyContinue'
 
-Write-Host "OZPanel Windows Edition v9.2.0 — Chương Minh Studio" -ForegroundColor Cyan
-Write-Host "Tải Setup file v9.2.0 từ GitHub..." -ForegroundColor Gray
+Write-Host "OZPanel Windows Edition v9.2.1 — Chương Minh Studio" -ForegroundColor Cyan
+Write-Host "Tải Setup file v9.2.1 từ GitHub..." -ForegroundColor Gray
 
-$url  = "https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/releases/v9.2.0-win/OZPanel-Setup-x64.exe"
+$url  = "https://raw.githubusercontent.com/chuongminhofficial/ozPanel-win/main/releases/v9.2.1-win/OZPanel-Setup-x64.exe"
 $dest = "$env:TEMP\OZPanel-Setup-x64.exe"
 
-Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -Headers @{"User-Agent" = "OZPanel-Installer/9.2.0"}
+Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -Headers @{"User-Agent" = "OZPanel-Installer/9.2.1"}
 Write-Host "Đã tải: $dest" -ForegroundColor Green
 
 $sig = Get-AuthenticodeSignature $dest

@@ -1,6 +1,6 @@
-﻿#requires -Version 4.0
+#requires -Version 4.0
 <#
-    OZPanel Enterprise Edition v9.2.0-win - Smart Offline-First & Multi-Language Installer
+    OZPanel Enterprise Edition v9.2.1-win - Smart Offline-First & Multi-Language Installer
     - Compatible with Windows 10, Windows 11, Windows Server 2012 / 2012 R2 / 2016 / 2019 / 2022 / 2025
     - Automatically uses local oz_windows_vi.ps1 / oz_windows_<lang>.ps1 if present in the same directory (100% Offline Ready)
     - Falls back to CDN only if local package is not present
@@ -60,7 +60,7 @@ function Test-CdnPackage {
 
 $detected = Get-DetectedLanguage -RequestedLang $Lang
 Write-Host "+==========================================================================+" -ForegroundColor Cyan
-Write-Host "|  OZPANEL ENTERPRISE EDITION v9.2.0-win - CHUONG MINH STUDIO INSTALLER    |" -ForegroundColor Cyan
+Write-Host "|  OZPANEL ENTERPRISE EDITION v9.2.1-win - CHUONG MINH STUDIO INSTALLER    |" -ForegroundColor Cyan
 Write-Host "+==========================================================================+" -ForegroundColor Cyan
 Write-Host ("[INFO] Detected System Language / Region: " + $detected.ToUpperInvariant() + " (TimeZone: " + [TimeZoneInfo]::Local.Id + ")") -ForegroundColor Gray
 
@@ -138,11 +138,12 @@ if (Test-Path -LiteralPath $ozCmd) {
 }
 if ($exitCode -ne 0) { exit $exitCode }
 
+
 # SIG # Begin signature block
 # MIIciQYJKoZIhvcNAQcCoIIcejCCHHYCAQExDzANBglghkgBZQMEAgEFADB5Bgor
 # BgEEAYI3AgEEoGswaTA0BgorBgEEAYI3AgEeMCYCAwEAAAQQH8w7YFlLCE63JNLG
-# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCCHdcooBN8NLTF9
-# k2GiLIGkZIHhHWd9vGx3NDXiXyFkNqCCFqQwggNmMIICTqADAgECAhB69FKZgwqf
+# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCAdaCuzcsvUKbSU
+# xe3St1WAXlToxlOBl6j3+VXTUHyGNKCCFqQwggNmMIICTqADAgECAhB69FKZgwqf
 # u0PqL3ZJCnh1MA0GCSqGSIb3DQEBCwUAMEsxCzAJBgNVBAYTAlZOMR0wGwYDVQQK
 # DBRDaMawxqFuZyBNaW5oIFN0dWRpbzEdMBsGA1UEAwwUQ2jGsMahbmcgTWluaCBT
 # dHVkaW8wHhcNMjYxMTExMTg0NzM5WhcNMzExMTExMTg1NzM5WjBLMQswCQYDVQQG
@@ -268,28 +269,28 @@ if ($exitCode -ne 0) { exit $exitCode }
 # aCBTdHVkaW8CEHr0UpmDCp+7Q+ovdkkKeHUwDQYJYIZIAWUDBAIBBQCggYQwGAYK
 # KwYBBAGCNwIBDDEKMAigAoAAoQKAADAZBgkqhkiG9w0BCQMxDAYKKwYBBAGCNwIB
 # BDAcBgorBgEEAYI3AgELMQ4wDAYKKwYBBAGCNwIBFTAvBgkqhkiG9w0BCQQxIgQg
-# jFtO+TywoVvw1S30vboDRxK6Kotj/kSUQYhnaECrFBYwDQYJKoZIhvcNAQEBBQAE
-# ggEAMr3nhOxXITaqLEBYMTPwAQmoEdeZ/AfOrKhXi6oA0qYjof8ZvzgkSCxUz+0t
-# CKDXFJnaCq9g4q+QeTtmiP4q4l4TJyMMRo+XBSEIQmf3x7cujohpxPjuZj/MbFPm
-# g47rmFwzVjIh1siFc55VGm25UJQw5Vg6hu9QpH9lCb+EVZm06vuAvFsJc9yYvfCb
-# MIioh+9Of4UFL3Urx6clGaQryfvZwKNQUTzKtwv3JnVebVOFT941fTqgQO/XyVL4
-# lCWe7zVC/6Vte5S4l3wlI1HlGi2NAI2q0iNeEJ8mV2hACyvYCtjz+Rby4uTSo3wR
-# zP4GVsM0DyHyppTD1vJBzI2r2KGCAyYwggMiBgkqhkiG9w0BCQYxggMTMIIDDwIB
+# scDH2ntd/pCq/3mNwLe4BBl99K5iGTX7yFJgPbdHoTowDQYJKoZIhvcNAQEBBQAE
+# ggEAPtGmh9ztt1YUKCenxXylfgjmSFOqVN3J3KzIIZRANDBZRC/AOszQldamCg+x
+# LXyL33hVIv8h7JL4T8FlWBgWqHtmi6xo9iWpK++hGkT8WEnK/+HYHvwq65BW7cCp
+# 9v6Ui3Oew56t6/RA7tAaw6wBFw2cGZ3BPagy4SMy534+lpXakyyweJY7fxhsFpC1
+# RYCH/mvfQGi4oxGdkLaLy42oIGhYFfaWdE5Ma1DdEXx0jChk8c6siAiKesW7Ebdd
+# CrmxXAH2jfxnTBmuEG24CWZSbUVBAQPy7Lg22+QrfKvDGD0+uhZWV2LJfYKc/Fg2
+# GOy0cCY+BQk45nfZGlFRLZ1+AaGCAyYwggMiBgkqhkiG9w0BCQYxggMTMIIDDwIB
 # ATB9MGkxCzAJBgNVBAYTAlVTMRcwFQYDVQQKEw5EaWdpQ2VydCwgSW5jLjFBMD8G
 # A1UEAxM4RGlnaUNlcnQgVHJ1c3RlZCBHNCBUaW1lU3RhbXBpbmcgUlNBNDA5NiBT
 # SEEyNTYgMjAyNSBDQTECEAhP3DNPfkVO28MPj/mSGDUwDQYJYIZIAWUDBAIBBQCg
 # aTAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEPFw0yNjEx
-# MjcxOTEyMzJaMC8GCSqGSIb3DQEJBDEiBCBWARHHacKbdA2eNVzxSLGBhQ0pAAS+
-# Oq0TmujW0ujTpjANBgkqhkiG9w0BAQEFAASCAgBKX8b7BdSaJb5fxwJeBuAit2nN
-# 25bENSGvaIFrHkPlm0iPzIRrF4QcToIvSz347aHZcq+PmecNiLlGBKlh28UUs8mW
-# zRbJCJtCFIGjU8rhjDTGAJkdPnROxBEfXulc4qd2Yol/EmdGgPgDNoXYIOG+fsrB
-# qeoKzQMz5ZXogBsEZmyrMlVFaq5VqLPCT0JBbU7xzM/lgj24pGoYLotA8M7KrJWz
-# CVsSYostkTU1h8r/yVq9OgzlJxb/h6st1AGoY5FfopYs/Q/jH7FVxNP1B5HjS6S5
-# KGC9Ly6N+DzDUh2gEjLtMm/yCVLIOKKTvj40GNEKjMHGqnAB/FyEdJh1E4SPppEU
-# SpvHl42Qav4s8mBzPNoIDZf8/xJ7tbNrIcMV4XWIy0HyIcR0lNyKWqdBvvaKfIhh
-# PQJc63/9H1I83D4+unUYxJHZxfRv1z9cfQu7Pqv0ivW1ZK9CsGQ7xlBYydj65g0D
-# F6a369zlX3loL0rgk6Lg3L/k2Ctrsy8i3AJRpzhD4FLmyPuARP09HZcZtS5OT2//
-# mjkakffkrM301UAEj0kUs/y/Slax1STzhY1S0QXO4LsP1GHOsrKb75FHQ1QgpNZe
-# wND5k3JuKxg03AK4heDcO+qr7ZC8PoZDjlex7sifvCvjt1FzVUgM/GiM7eTt4Gwj
-# +kHP4jKweE247EiFpg==
+# MzAyMDA5MzFaMC8GCSqGSIb3DQEJBDEiBCCA4JxiEievfQ0yE3LhDRn/mrphfx8p
+# Pu02qnV5gK0EZTANBgkqhkiG9w0BAQEFAASCAgAfr3sAzHCh3asRzu9I/tfdwbEf
+# tPyUcpzsgtqnstWDRhIR+WLea21d95R3Xzvek42j/c/E4sRGV81g0XMT6xWDn0eF
+# nTHaGQYv0xv/pqKDn7pKBlH/xWqRKfcZDbbH6+gInyQ1gybQZXAnJTzNA3HhPhOV
+# I2i/SrNtp9tp5D2nnZ7l/XGMnG1d1yBNtwX8i/HyUEUSfdgbDoQ84xKC7Wl5givc
+# K9PaBwDTTWMQ1EnlsdJCPBHvvsYrwARRkyDidpDX95isBUduEItblHWuIh3KrhjY
+# 2bEkTuv6hZqId1qVHJapEgNRemEJOV7g4auAWyJhIr/AyQhEOfHO7Nc6agj+tFgv
+# 2XzHXHrWuPIOE7A4QfO57WYBXbzDJfwwWFlHX25TRcPb6zwDsdEqbQcLjfBNh8ws
+# rPaiq0nW6BkaxWnm/bTYOb3XrDYn06Vp0nCjsayiHu5PxNURtzzDrVr7VXox1X02
+# f8dioNnHHfdFF+X2KrZ4fKPziMqLlkJi33CN1QeS1R8IKTEzcO0l0wEt0xRUnuky
+# cLXfipBiKWwevoq9xNPWNgSqrKBt33D6YxuR2j+5i+myRi1b2rW9JxlrivjmlNLy
+# XGuzfhl9LXbBkur3lZsT31C5WKY8rjPYgPTcLCPz/YfBIS8xFwn+VCygw1dNTCmg
+# JFlu8mAsb5vsensbiA==
 # SIG # End signature block

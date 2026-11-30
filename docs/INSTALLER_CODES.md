@@ -1,4 +1,4 @@
-# OZPanel Windows Installer — Silent Switches & Return Codes (v9.2.0+)
+# OZPanel Windows Installer — Silent Switches & Return Codes (v9.2.1+)
 
 Official documentation for **OZPanel Windows Edition (`OZPanel-Setup-x64.exe`)** command-line switches and EXE return codes used by **Microsoft Store**, **WinGet**, and enterprise deployment tools.
 

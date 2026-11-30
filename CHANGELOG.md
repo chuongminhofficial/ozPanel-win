@@ -1,3 +1,9 @@
+# Changelog
+
+## v9.2.1-win (2026-12-01)
+- Fixed PerMonitorV2 High-DPI scaling (100%–250%, verified at 2560x1600 @ 200%) across all desktop panels, topbar, sidebar, feature cards, File Studio, and dialogs (Microsoft Store Policy 10.1.2.10).
+- Updated official OZPanel brand icon, .ico, MSIX visual assets, and Partner Center StoreLogos (300x300 & 1080x1080) with native Windows caption glyphs (— □ ×), removing all non-Windows UI indicators (Policy 10.1.1.5).
+
 # Changelog — OZPanel Windows Edition
 
 All notable changes to OZPanel Windows Edition.
